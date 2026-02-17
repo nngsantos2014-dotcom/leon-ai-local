@@ -45,3 +45,14 @@ core/data/models/audio/asr/**/*.*
 package.json.backup
 .python-version
 schemas/**/*.json
+node_modules/
+.env
+bin/
+core/data/models/
+bridges/python/src/.venv/
+tcp_server/src/.venv/
+dist/
+server/dist/
+*.log
+*.exe
+*.dll
